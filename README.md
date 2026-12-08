@@ -12,6 +12,9 @@ Walter is played by a frontier language model with a hidden case file. He protec
 
 If the network is unavailable, Walter falls back to scripted lines so the game still plays end to end.
 
+## Demo video
+https://youtu.be/eWgd8jBU7Lo
+
 ## Screenshots
 ![Case closed](docs/case_closed.png)
 
